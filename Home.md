@@ -2,6 +2,8 @@
 
 rjBitSeq is a Bayesian model selection approach in order to simultaneously estimate transcript expression and perform Differential Expression (DE) analysis from RNA-seq data, given two (replicated) samples of biological conditions. A hierarchical Bayesian model builds upon the BitSeq framework and the posterior distribution of transcript expression and differential expression is inferred using Markov Chain Monte Carlo (MCMC). A Gibbs sampler is implemented for fixed dimension updates, while a reversible jump proposal is used for transdimensional transitions. A cluster representation of the aligned reads to the transcriptome allows the parallel estimation of the marginal posterior distribution of subsets of transcripts.
 
+# Required software and installation (LINUX)
+
 In order to succesfully install the rjBitSeq pipeline, the following software is required:
 * Boost (C++ libraries)
 * BitSeq
@@ -9,7 +11,7 @@ In order to succesfully install the rjBitSeq pipeline, the following software is
 * R libraries: 'Matrix', 'foreach', 'doMC'
 * parallel GNU shell tool.
 
-Bowtie2 (or 1) is also required in order to map the RNA-seq reads into the reference transcriptome. 
+Bowtie2 (or 1) is also required in order to map the RNA-seq reads into the reference transcriptome. To install rjBitSeq on your Linux system [download](https://github.com/mqbssppe/rjBitSeq-1.0/archive/master.zip) and extract the source code, then enter into the extracted directory and run `make`.
 
 # Usage 
 
