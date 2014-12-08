@@ -1,0 +1,48 @@
+# Welcome to the rjBitSeq-1.0 wiki! 
+
+rjBitSeq is a Bayesian model selection approach that can be used in order to simultaneously estimate transcript expression and perform Differential Expression (DE) analysis, given two (replicated) samples of biological conditions. A hierarchical Bayesian model builds upon the BitSeq framework and the posterior distribution of transcript expression and differential expression is inferred using Markov Chain Monte Carlo (MCMC). A Gibbs sampler is implemented for fixed dimension updates, while a reversible jump proposal is used for transdimensional transitions. A cluster representation of the aligned reads to the transcriptome is introduced, allowing parallel estimation of the marginal posterior distribution of subsets of transcripts under reasonable computing time.
+
+In order to succesfully install the rjBitSeq pipeline, the following software is required:
+* Boost (C++ libraries)
+* BitSeq
+* R (version >= 3.0.2)
+* R libraries: 'Matrix', 'foreach', 'doMC'
+* parallel GNU shell tool.
+
+Bowtie2 (or 1) is also required in order to map the RNA-seq reads into the reference transcriptome. 
+
+# Usage 
+
+    rjBitSeq <outputDir> <.prob files condition A> C <prob files condition B>
+
+where: `outputDir` denotes the name of the folder that all output will be written, `.prob files condition A` and `.prob files condition B` denote the files that contain the alignment probabilities of each read for condition A and B, respectively. In order to compute the alignment probabilities it is required to:  
+* map each set of reads with `bowtie` 
+* use the `parseAlignment` command of BitSeq.  
+
+The overall workflow is summarized at the following Figure.
+
+![General work-flow of the algorithm](https://dl.dropboxusercontent.com/u/78840230/pipe.png)
+
+At first, the short reads (.fastq files) for each condition (A and B) are mapped to the reference transcriptome using Bowtie. The alignments (.sam files) are pre-processed using the parseAlignment command of BitSeq in order to compute the alignment probabilities for each read (.prob files). These files are used as the input of the proposed algorithm in order to (a) compute the clusters of reads and transcripts and (b) run 
+the rjMCMC algorithm for each cluster. The output is a file containing the estimates of relative transcript expression for each condition, the posterior probability of differential expression and the list of differentially expressed transcripts controlling the False Discovery Rate at the 0.01, 0.05 and 0.10 levels.
+
+# Example
+
+Assume that there are two replicates per sample consisting of paired-end reads: `A1_1.fastq`, `A1_2.fastq`,  `A2_1.fastq` and `A2_2.fastq` for sample A and `B1_1.fastq`, `B1_2.fastq`, `B2_1.fastq` and `B2_2.fastq` for sample B. Denote by `reference.fa` the fasta file with the transcriptome annotation. Let `outputDir` denotes the output directory of the rjMCMC algorithm. The following code describes a typical implementation of the whole pipeline, assuming that all input files are in the working directory (replace by the full paths otherwise).
+
+    # build bowtie2 indices and align reads
+    bowtie2-build -f reference.fa reference
+    bowtie2 -q -k 100 --no-mixed --no-discordant -x reference -1 A1_1.fastq -2 A1_2.fastq -S A1.sam 
+    bowtie2 -q -k 100 --no-mixed --no-discordant -x reference -1 A2_1.fastq -2 A2_2.fastq -S A2.sam 
+    bowtie2 -q -k 100 --no-mixed --no-discordant -x reference -1 B1_1.fastq -2 B1_2.fastq -S B1.sam 
+    bowtie2 -q -k 100 --no-mixed --no-discordant -x reference -1 B2_1.fastq -2 B2_2.fastq -S B2.sam 
+
+    # compute alignment probabilities with BitSeq
+    parseAlignment A1.sam -o A1.prob --trSeqFile reference.fa --uniform
+    parseAlignment A2.sam -o A2.prob --trSeqFile reference.fa --uniform
+    parseAlignment B1.sam -o B1.prob --trSeqFile reference.fa --uniform
+    parseAlignment B2.sam -o B2.prob --trSeqFile reference.fa --uniform
+    # compute clusters and apply the rjMCMC algorithm
+    rjBitSeq outputDir A1.prob A2.prob C B1.prob B2.prob
+
+The output is written to outputDir/estimates.txt.
