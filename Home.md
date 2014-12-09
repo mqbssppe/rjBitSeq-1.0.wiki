@@ -25,7 +25,9 @@ In order to succesfully install the rjBitSeq pipeline, the following software is
 
 In order to compute the alignment probabilities it is required to:  
 * map each set of reads with `bowtie` 
-* use the `parseAlignment` command of BitSeq.  
+* use the `parseAlignment` command of BitSeq. 
+
+See the [Example](https://github.com/mqbssppe/rjBitSeq-1.0/wiki#example) section for more details.
 
 ### Main output file
 + `estimates.txt`: estimates of relative transcript expression for each condition, the posterior probability of differential expression the DE transcripts, when controlling the FDR at the 0.01, 0.05 and 0.10 levels.
