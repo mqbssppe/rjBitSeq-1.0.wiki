@@ -27,7 +27,7 @@ In order to compute the alignment probabilities it is required to:
 * map each set of reads with `bowtie` 
 * use the `parseAlignment` command of BitSeq.  
 
-### Output files
+### Main output file
 + `estimates.txt`: estimates of relative transcript expression for each condition, the posterior probability of differential expression the DE transcripts, when controlling the FDR at the 0.01, 0.05 and 0.10 levels.
 
 The overall workflow is summarized at the following Figure.
