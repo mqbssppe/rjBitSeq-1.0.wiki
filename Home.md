@@ -32,6 +32,13 @@ See the [Example](https://github.com/mqbssppe/rjBitSeq-1.0/wiki#example) section
 ### Main output file
 + `estimates.txt`: estimates of relative transcript expression for each condition, the posterior probability of differential expression the DE transcripts, when controlling the FDR at the 0.01, 0.05 and 0.10 levels.
 
+### Supplementary output files
+
++ `tmp/finalClusters.txt`: grouping of transcripts into clusters
++ `tmp/nReadsPerCluster.txt`: total number of reads per cluster for each condition
++ `tmp/triplet_sparse_matrix.txt`: Non-zero elements of the sparse matrix. The first and second column corresponds to the row and column indices, respectively.
+
+
 The overall workflow is summarized at the following Figure.
 
 ![General work-flow of the algorithm](https://dl.dropboxusercontent.com/u/78840230/pipe.png)
@@ -60,3 +67,5 @@ Assume that there are two replicates per sample consisting of paired-end reads: 
     rjBitSeq outputDir A1.prob A2.prob C B1.prob B2.prob
 
 The output is written to `outputDir/estimates.txt`.
+
+
