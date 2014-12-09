@@ -36,7 +36,7 @@ See the [Example](https://github.com/mqbssppe/rjBitSeq-1.0/wiki#example) section
 
 + `tmp/finalClusters.txt`: grouping of transcripts into clusters
 + `tmp/nReadsPerCluster.txt`: total number of reads per cluster for each condition
-+ `tmp/triplet_sparse_matrix.txt`: Non-zero elements of the sparse matrix. The first and second column corresponds to the row and column indices, respectively.
++ `tmp/triplet_sparse_matrix.txt`: Non-zero elements of the sparse matrix. The first and second column correspond to the row and column indices, respectively.
 
 
 The overall workflow is summarized at the following Figure.
