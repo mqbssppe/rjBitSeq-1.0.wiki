@@ -59,4 +59,4 @@ Assume that there are two replicates per sample consisting of paired-end reads: 
     # compute clusters and apply the rjMCMC algorithm
     rjBitSeq outputDir A1.prob A2.prob C B1.prob B2.prob
 
-The output is written to outputDir/estimates.txt.
+The output is written to `outputDir/estimates.txt`.
