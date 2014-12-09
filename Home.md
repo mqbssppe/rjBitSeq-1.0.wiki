@@ -55,6 +55,7 @@ Assume that there are two replicates per sample consisting of paired-end reads: 
     parseAlignment A2.sam -o A2.prob --trSeqFile reference.fa --uniform
     parseAlignment B1.sam -o B1.prob --trSeqFile reference.fa --uniform
     parseAlignment B2.sam -o B2.prob --trSeqFile reference.fa --uniform
+
     # compute clusters and apply the rjMCMC algorithm
     rjBitSeq outputDir A1.prob A2.prob C B1.prob B2.prob
 
