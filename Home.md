@@ -55,10 +55,10 @@ Assume that there are two replicates per sample consisting of paired-end reads: 
 
     # build bowtie2 indices and align reads
     bowtie2-build -f reference.fa reference
-    bowtie2 -q -k 100 --no-mixed --no-discordant -x reference -1 A1_1.fastq -2 A1_2.fastq -S A1.sam 
-    bowtie2 -q -k 100 --no-mixed --no-discordant -x reference -1 A2_1.fastq -2 A2_2.fastq -S A2.sam 
-    bowtie2 -q -k 100 --no-mixed --no-discordant -x reference -1 B1_1.fastq -2 B1_2.fastq -S B1.sam 
-    bowtie2 -q -k 100 --no-mixed --no-discordant -x reference -1 B2_1.fastq -2 B2_2.fastq -S B2.sam 
+    bowtie2 -q -k 100 --no-mixed --no-discordant --threads 4 -x reference -1 A1_1.fastq -2 A1_2.fastq -S A1.sam 
+    bowtie2 -q -k 100 --no-mixed --no-discordant --threads 4 -x reference -1 A2_1.fastq -2 A2_2.fastq -S A2.sam 
+    bowtie2 -q -k 100 --no-mixed --no-discordant --threads 4 -x reference -1 B1_1.fastq -2 B1_2.fastq -S B1.sam 
+    bowtie2 -q -k 100 --no-mixed --no-discordant --threads 4 -x reference -1 B2_1.fastq -2 B2_2.fastq -S B2.sam 
 
     # compute alignment probabilities with BitSeq
     parseAlignment A1.sam -o A1.prob --trSeqFile reference.fa --uniform
