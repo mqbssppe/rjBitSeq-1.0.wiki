@@ -1,6 +1,13 @@
 # Welcome to the rjBitSeq-1.0 wiki! 
 
-rjBitSeq is a Bayesian model selection approach in order to simultaneously estimate transcript expression and perform Differential Expression (DE) analysis from RNA-seq data, given two (replicated) samples of biological conditions. A hierarchical Bayesian model builds upon the BitSeq framework and the posterior distribution of transcript expression and differential expression is inferred using Markov Chain Monte Carlo (MCMC). A Gibbs sampler is implemented for fixed dimension updates, while a reversible jump proposal is used for transdimensional transitions. A cluster representation of the aligned reads to the transcriptome allows the parallel estimation of the marginal posterior distribution of subsets of transcripts.
+rjBitSeq [1] is a Bayesian model selection approach in order to simultaneously estimate transcript expression and perform Differential Expression (DE) analysis from RNA-seq data, given two (replicated) samples of biological conditions. A hierarchical Bayesian model builds upon the BitSeq [2, 3] framework and the posterior distribution of transcript expression and differential expression is inferred using Markov Chain Monte Carlo (MCMC). A Gibbs sampler is implemented for fixed dimension updates, while a reversible jump proposal is used for transdimensional transitions. A cluster representation of the aligned reads to the transcriptome allows the parallel estimation of the marginal posterior distribution of subsets of transcripts.
+
+1. Papastamoulis P. and Rattray M. (2014). _A Bayesian model selection approachfor Identifying differentially expressed transcripts from RNA-Seq data._ (submitted). 
+
+2. Glaus P, Honkela A. and Rattray M. (2012). _Identifying differentially expressed transcripts from {R}{N}{A}-{S}eq data with biological variation._ Bioinformatics (28): 1721-1728.
+
+3. Papastamoulis P., Hensman J., Glaus, P. and Rattray M. (2014). _Improved variational Bayes inference for transcript expression estimation._ Statistical Applications in Genetics and Molecular Biology (13), vol 2: 213-216.
+
 
 # Required software and installation (LINUX)
 
