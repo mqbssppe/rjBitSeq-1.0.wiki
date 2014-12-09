@@ -20,8 +20,8 @@ In order to succesfully install the rjBitSeq pipeline, the following software is
 ### Input notation: 
 
 + `outputDir`: output directory
-+ `.prob files condition A`: Space-separated list of files that contain the alignment probabilities of each read for condition B.
-+ `.prob files condition B`: Space-separated list of files that contain the alignment probabilities of each read for condition B.
++ `.prob files condition A`: Space-separated list of files that contain the alignment probabilities of each read per replicate of condition A.
++ `.prob files condition B`: Space-separated list of files that contain the alignment probabilities of each read per replicate of condition B.
 
 In order to compute the alignment probabilities it is required to:  
 * map each set of reads with `bowtie` 
