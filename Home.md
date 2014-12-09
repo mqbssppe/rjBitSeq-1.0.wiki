@@ -4,7 +4,7 @@ rjBitSeq is a Bayesian model selection approach in order to simultaneously estim
 
 # Required software and installation (LINUX)
 
-In order to succesfully install the rjBitSeq pipeline, the following software is required:
+In order to successfully install the rjBitSeq pipeline, the following software is required:
 * [Boost](http://www.boost.org/) (C++ libraries)
 * [BitSeq](https://github.com/BitSeq/BitSeq)
 * R (version >= 3.0.2)
