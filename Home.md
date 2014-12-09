@@ -26,7 +26,7 @@ Assuming that rjBitSeq is compiled from source and that its binaries are include
 
     rjBitSeq <outputDir> <.prob files condition A> C <prob files condition B>
 
-Also note that your `$PATH` variable should also includes `R`, `boost` libraries and `parallelGNU` shell tool.
+Your `$PATH` variable should also includes `R`, `boost` libraries and `parallelGNU` shell tool.
 
 ### Input notation: 
 
@@ -65,7 +65,7 @@ The last step runs in parallel, based on the number of cores in your system. If 
 Assume that there are two replicates per sample consisting of paired-end reads: `A1_1.fastq`, `A1_2.fastq`,  `A2_1.fastq` and `A2_2.fastq` for sample A and `B1_1.fastq`, `B1_2.fastq`, `B2_1.fastq` and `B2_2.fastq` for sample B. Denote by `reference.fa` the fasta file with the transcriptome annotation. Let `outputDir` denotes the output directory of the rjMCMC algorithm. The following code describes a typical implementation of the whole pipeline, assuming that all input files are in the working directory (replace by the full paths otherwise).
 
     # build bowtie2 indices and align reads
-    # [bowtie2 should be included in your $PATH]
+    # [bowtie2 should also be included in your $PATH]
     bowtie2-build -f reference.fa reference
     bowtie2 -q -k 100 --no-mixed --no-discordant --threads 4 -x reference -1 A1_1.fastq -2 A1_2.fastq -S A1.sam 
     bowtie2 -q -k 100 --no-mixed --no-discordant --threads 4 -x reference -1 A2_1.fastq -2 A2_2.fastq -S A2.sam 
@@ -73,7 +73,7 @@ Assume that there are two replicates per sample consisting of paired-end reads: 
     bowtie2 -q -k 100 --no-mixed --no-discordant --threads 4 -x reference -1 B2_1.fastq -2 B2_2.fastq -S B2.sam 
 
     # compute alignment probabilities with BitSeq
-    # [BitSeq should be included in your $PATH]
+    # [BitSeq should also be included in your $PATH]
     parseAlignment A1.sam -o A1.prob --trSeqFile reference.fa --uniform
     parseAlignment A2.sam -o A2.prob --trSeqFile reference.fa --uniform
     parseAlignment B1.sam -o B1.prob --trSeqFile reference.fa --uniform
