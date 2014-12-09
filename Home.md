@@ -17,7 +17,7 @@ In order to succesfully install the rjBitSeq pipeline, the following software is
 
     rjBitSeq <outputDir> <.prob files condition A> C <prob files condition B>
 
-where: 
+### Input notation: 
 
 + `outputDir`: output directory
 + `.prob files condition A`: Space-separated list of files that contain the alignment probabilities of each read for condition B.
@@ -27,12 +27,15 @@ In order to compute the alignment probabilities it is required to:
 * map each set of reads with `bowtie` 
 * use the `parseAlignment` command of BitSeq.  
 
+### Output files
++ `estimates.txt`: estimates of relative transcript expression for each condition, the posterior probability of differential expression the DE transcripts, when controlling the FDR at the 0.01, 0.05 and 0.10 levels.
+
 The overall workflow is summarized at the following Figure.
 
 ![General work-flow of the algorithm](https://dl.dropboxusercontent.com/u/78840230/pipe.png)
 
 At first, the short reads (.fastq files) for each condition (A and B) are mapped to the reference transcriptome using Bowtie. The alignments (.sam files) are pre-processed using the parseAlignment command of BitSeq in order to compute the alignment probabilities for each read (.prob files). These files are used as the input of the proposed algorithm in order to (a) compute the clusters of reads and transcripts and (b) run 
-the rjMCMC algorithm for each cluster. The output is a file containing the estimates of relative transcript expression for each condition, the posterior probability of differential expression and the list of differentially expressed transcripts controlling the False Discovery Rate at the 0.01, 0.05 and 0.10 levels.
+the rjMCMC algorithm for each cluster. The output is a file containing the estimates of relative transcript expression for each condition, the posterior probability of differential expression and the list of differentially expressed transcripts, when controlling the False Discovery Rate at the 0.01, 0.05 and 0.10 levels.
 
 # Example
 
