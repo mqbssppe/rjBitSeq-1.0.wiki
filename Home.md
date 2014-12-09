@@ -4,7 +4,7 @@ rjBitSeq [1] is a Bayesian model selection approach in order to simultaneously e
 
 1. Papastamoulis P. and Rattray M. (2014). _A Bayesian model selection approachfor Identifying differentially expressed transcripts from RNA-Seq data._ (submitted). 
 
-2. Glaus P, Honkela A. and Rattray M. (2012). _Identifying differentially expressed transcripts from {R}{N}{A}-{S}eq data with biological variation._ Bioinformatics (28): 1721-1728.
+2. Glaus P, Honkela A. and Rattray M. (2012). _Identifying differentially expressed transcripts from RNA-Seq data with biological variation._ Bioinformatics (28): 1721-1728.
 
 3. Papastamoulis P., Hensman J., Glaus, P. and Rattray M. (2014). _Improved variational Bayes inference for transcript expression estimation._ Statistical Applications in Genetics and Molecular Biology (13), vol 2: 213-216.
 
