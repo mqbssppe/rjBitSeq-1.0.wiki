@@ -14,8 +14,8 @@ rjBitSeq [1] implements a Bayesian model selection approach in order to simultan
 In order to successfully install the rjBitSeq pipeline, the following software is required:
 * [Boost](http://www.boost.org/) (C++ libraries)
 * [BitSeq](https://github.com/BitSeq/BitSeq)
-* R (version >= 3.0.2)
-* R libraries: [`Matrix`](http://cran.r-project.org/web/packages/Matrix/index.html), [`foreach`](http://cran.r-project.org/web/packages/foreach/index.html), [`doMC`](http://cran.r-project.org/web/packages/doMC/index.html)
+* `R` (version >= 3.0.2)
+* `R` libraries: [`Matrix`](http://cran.r-project.org/web/packages/Matrix/index.html), [`foreach`](http://cran.r-project.org/web/packages/foreach/index.html), [`doMC`](http://cran.r-project.org/web/packages/doMC/index.html)
 * [`parallel` GNU](http://www.gnu.org/software/parallel/) shell tool.
 
 [Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) (or 1) is also required in order to map the RNA-seq reads into the reference transcriptome. To install rjBitSeq on your Linux system [download](https://github.com/mqbssppe/rjBitSeq-1.0/archive/master.zip) and extract the source code, then enter into the extracted directory and run `make`, assuming that `g++` GNU compiler is available on your system. 
@@ -25,6 +25,8 @@ In order to successfully install the rjBitSeq pipeline, the following software i
 Assuming that rjBitSeq is compiled from source and that its binaries are included in your `$PATH` variable, the following command wraps all necessary functions:
 
     rjBitSeq <outputDir> <.prob files condition A> C <prob files condition B>
+
+Also note that your `$PATH` variable should also includes `R`, `boost` libraries and `parallelGNU` shell tool.
 
 ### Input notation: 
 
@@ -39,7 +41,7 @@ In order to compute the alignment probabilities it is required to:
 See the [Example](https://github.com/mqbssppe/rjBitSeq-1.0/wiki#example) section for more details.
 
 ### Main output file
-+ `estimates.txt`: estimates of relative transcript expression for each condition, the posterior probability of differential expression the DE transcripts, when controlling the FDR at the 0.01, 0.05 and 0.10 levels.
++ `estimates.txt`: estimates of relative transcript expression for each condition, the posterior probability of differential expression and the DE transcripts, when controlling the FDR at the 0.01, 0.05 and 0.10 levels.
 
 ### Supplementary output files
 
@@ -63,6 +65,7 @@ The last step runs in parallel, based on the number of cores in your system. If 
 Assume that there are two replicates per sample consisting of paired-end reads: `A1_1.fastq`, `A1_2.fastq`,  `A2_1.fastq` and `A2_2.fastq` for sample A and `B1_1.fastq`, `B1_2.fastq`, `B2_1.fastq` and `B2_2.fastq` for sample B. Denote by `reference.fa` the fasta file with the transcriptome annotation. Let `outputDir` denotes the output directory of the rjMCMC algorithm. The following code describes a typical implementation of the whole pipeline, assuming that all input files are in the working directory (replace by the full paths otherwise).
 
     # build bowtie2 indices and align reads
+    # [bowtie2 should be included in your $PATH]
     bowtie2-build -f reference.fa reference
     bowtie2 -q -k 100 --no-mixed --no-discordant --threads 4 -x reference -1 A1_1.fastq -2 A1_2.fastq -S A1.sam 
     bowtie2 -q -k 100 --no-mixed --no-discordant --threads 4 -x reference -1 A2_1.fastq -2 A2_2.fastq -S A2.sam 
@@ -70,6 +73,7 @@ Assume that there are two replicates per sample consisting of paired-end reads: 
     bowtie2 -q -k 100 --no-mixed --no-discordant --threads 4 -x reference -1 B2_1.fastq -2 B2_2.fastq -S B2.sam 
 
     # compute alignment probabilities with BitSeq
+    # [BitSeq should be included in your $PATH]
     parseAlignment A1.sam -o A1.prob --trSeqFile reference.fa --uniform
     parseAlignment A2.sam -o A2.prob --trSeqFile reference.fa --uniform
     parseAlignment B1.sam -o B1.prob --trSeqFile reference.fa --uniform
