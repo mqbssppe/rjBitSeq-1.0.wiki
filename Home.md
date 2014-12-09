@@ -22,7 +22,7 @@ In order to successfully install the rjBitSeq pipeline, the following software i
 
 # Usage 
 
-Assuming that rjBitSeq is compiled from source and that it is included in your `$PATH` variable, the following command wraps all necessary functions:
+Assuming that rjBitSeq is compiled from source and that its binaries are included in your `$PATH` variable, the following command wraps all necessary functions:
 
     rjBitSeq <outputDir> <.prob files condition A> C <prob files condition B>
 
