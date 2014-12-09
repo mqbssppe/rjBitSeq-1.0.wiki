@@ -5,13 +5,13 @@ rjBitSeq is a Bayesian model selection approach in order to simultaneously estim
 # Required software and installation (LINUX)
 
 In order to succesfully install the rjBitSeq pipeline, the following software is required:
-* Boost (C++ libraries)
-* BitSeq
+* [Boost](http://www.boost.org/) (C++ libraries)
+* [BitSeq](https://github.com/BitSeq/BitSeq)
 * R (version >= 3.0.2)
-* R libraries: 'Matrix', 'foreach', 'doMC'
-* parallel GNU shell tool.
+* R libraries: [`Matrix`](http://cran.r-project.org/web/packages/Matrix/index.html), [`foreach`](http://cran.r-project.org/web/packages/foreach/index.html), [`doMC`](http://cran.r-project.org/web/packages/doMC/index.html)
+* [`parallel` GNU](http://www.gnu.org/software/parallel/) shell tool.
 
-Bowtie2 (or 1) is also required in order to map the RNA-seq reads into the reference transcriptome. To install rjBitSeq on your Linux system [download](https://github.com/mqbssppe/rjBitSeq-1.0/archive/master.zip) and extract the source code, then enter into the extracted directory and run `make`.
+[Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) (or 1) is also required in order to map the RNA-seq reads into the reference transcriptome. To install rjBitSeq on your Linux system [download](https://github.com/mqbssppe/rjBitSeq-1.0/archive/master.zip) and extract the source code, then enter into the extracted directory and run `make`.
 
 # Usage 
 
