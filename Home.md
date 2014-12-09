@@ -17,7 +17,13 @@ In order to succesfully install the rjBitSeq pipeline, the following software is
 
     rjBitSeq <outputDir> <.prob files condition A> C <prob files condition B>
 
-where: `outputDir` denotes the name of the folder that all output will be written, `.prob files condition A` and `.prob files condition B` denote the files that contain the alignment probabilities of each read for condition A and B, respectively. In order to compute the alignment probabilities it is required to:  
+where: 
+
++ `outputDir`: output directory
++ `.prob files condition A`: files that contain the alignment probabilities of each read for condition B.
++ `.prob files condition B`: files that contain the alignment probabilities of each read for condition B.
+
+In order to compute the alignment probabilities it is required to:  
 * map each set of reads with `bowtie` 
 * use the `parseAlignment` command of BitSeq.  
 
