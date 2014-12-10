@@ -34,8 +34,10 @@ Your `$PATH` variable should also includes `R`, `boost` libraries and `parallelG
 + `.prob files condition A`: Space-separated list of files that contain the alignment probabilities of each read per replicate of condition A.
 + `.prob files condition B`: Space-separated list of files that contain the alignment probabilities of each read per replicate of condition B.
 
-Pre-processing steps: In order to compute the alignment probabilities (`.prob` files) it is required to  
+Pre-processing steps: In order to compute the alignment probabilities (`.prob` files) it is required to 
+ 
 1. map each set of reads with `bowtie` 
+
 2. use the `parseAlignment` command of BitSeq. 
 
 See the [Example](https://github.com/mqbssppe/rjBitSeq-1.0/wiki#example) section for details.
