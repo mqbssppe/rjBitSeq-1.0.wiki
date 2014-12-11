@@ -53,7 +53,7 @@ See the [Example](https://github.com/mqbssppe/rjBitSeq-1.0/wiki#example) section
 
 # Check installation
 
-Extract the `.prob` files from `test-data.tar` and run the command:
+The user can check if everything is properly set using a small set of input files, included in the source archive. Extract the `.prob` files from `test-data.tar` and run the command:
 
     rjBitSeq testDataDir conditionA_1.prob conditionA_2.prob C conditionB_1.prob conditionB_2.prob
 
