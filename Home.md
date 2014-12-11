@@ -51,6 +51,14 @@ See the [Example](https://github.com/mqbssppe/rjBitSeq-1.0/wiki#example) section
 + `tmp/nReadsPerCluster.txt`: total number of reads per cluster for each condition
 + `tmp/triplet_sparse_matrix.txt`: Non-zero elements of the sparse matrix. The first and second column correspond to the row and column indices, respectively.
 
+# Check installation
+
+Extract the `.prob` files from `test-data.tar` and run the command:
+
+    rjBitSeq testDataDir conditionA_1.prob conditionA_2.prob C conditionB_1.prob conditionB_2.prob
+
+The installation will be successful if no error messages are displayed on the screen and the testDataDir/estimates.txt contains the estimates for a small set of 90 transcripts.
+
 # Workflow and parallel runs
 
 The overall workflow is summarized at the following Figure.
