@@ -57,7 +57,7 @@ The user can check if everything is properly set using a small set of input file
 
     rjBitSeq testDataDir conditionA_1.prob conditionA_2.prob C conditionB_1.prob conditionB_2.prob
 
-The installation will be successful if no error messages are displayed on the screen and the testDataDir/estimates.txt contains the estimates for a small set of 90 transcripts.
+The installation will be successful if no error messages are displayed on the screen and the testDataDir/estimates.txt contains the estimates for a small set of 90 transcripts (the run-time should be almost 1 minute).
 
 # Workflow and parallel runs
 
