@@ -67,4 +67,4 @@ Based on the available reads, the set of 90 transcripts is partitioned to 28 clu
 * ...
 * The last processed cluster corresponds to `clusterID = 15` and contains `1` transcript and `433` reads in total. 
 
-Note that the algorithm has been designed in a way that clusters with more reads are processed first.
+Note that the algorithm has been designed in a way that clusters with more reads are processed first. In realistic datasets, the number of clusters is very large: typical values are ranging from 5000 to 20000. Therefore, the user should prefer to redirect the printed output to a file.
