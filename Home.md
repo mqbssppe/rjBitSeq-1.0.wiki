@@ -51,4 +51,4 @@ Pre-processing steps: In order to compute the alignment probabilities (`.prob` f
 + `tmp/nReadsPerCluster.txt`: total number of reads per cluster for each condition
 + `tmp/triplet_sparse_matrix.txt`: Non-zero elements of the sparse matrix. The first and second column correspond to the row and column indices, respectively.
 
-See [this link](https://github.com/mqbssppe/rjBitSeq-1.0/wiki/Check-installation#printed-output) for description of the output printed on the screen. An example of a downstream analysis including mapping of reads, computation of alignment proababilities and running the rjMCMC algorithm is given [here](https://github.com/mqbssppe/rjBitSeq-1.0/wiki/Example).
+See [this link](https://github.com/mqbssppe/rjBitSeq-1.0/wiki/Check-installation#printed-output) for description of the output printed on the screen. An example of a downstream analysis including mapping of reads, computation of alignment probabilities and running the rjMCMC algorithm is given [here](https://github.com/mqbssppe/rjBitSeq-1.0/wiki/Example).
