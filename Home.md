@@ -57,7 +57,7 @@ The user can check if everything is properly set using a small set of input file
 
     rjBitSeq testDataDir conditionA_1.prob conditionA_2.prob C conditionB_1.prob conditionB_2.prob
 
-The installation will be successful if the following output is displayed (denote by `wd` the full path of your working directory:
+If the installation is successful, the expected output will be similar to the following lines (denote by `wd` the full path of your working directory:
 
     output written to wd/testDataDir
     First condition files:
