@@ -62,9 +62,9 @@ The test files correspond to the (logarithmic) alignment probabilities of reads 
 
 Based on the available reads, the set of 90 transcripts is partitioned to 28 clusters. The rjMCMC algorithm runs in parallel for each cluster (the previous output corresponds to 4 cores). 
 
-* The first cluster corresponds to clusterID = 20 and contains 4 transcripts and 1976 reads in total. 
-* The second cluster corresponds to clusterID = 17 and contains 4 transcripts and 1975 reads in total. 
+* The first processed cluster corresponds to clusterID = 20 and contains 4 transcripts and 1976 reads in total. 
+* The second processed cluster corresponds to clusterID = 17 and contains 4 transcripts and 1975 reads in total. 
 * ...
-* The last cluster corresponds to clusterID = 15 and contains 1 transcript and 433 reads in total. 
+* The last processed cluster corresponds to clusterID = 15 and contains 1 transcript and 433 reads in total. 
 
 Note that the algorithm has been designed in a way that clusters with more reads are processed first.
