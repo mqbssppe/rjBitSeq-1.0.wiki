@@ -24,7 +24,7 @@ The user can check if the installation is successful, see [this](https://github.
 
 # Usage 
 
-rjBitSeq works with alignment probabilities of reads on a given set of transcripts, for two conditions. These probabilities is the input of the calling function. 
+rjBitSeq works with alignment probabilities (`.prob` files) of reads on a given set of transcripts. There should be at least one `.prob` file for each of the two compared conditions. These probabilities are used as input of the main calling function. 
 
 ### Pre-processing steps
 
