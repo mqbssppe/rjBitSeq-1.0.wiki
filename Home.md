@@ -57,16 +57,16 @@ The user can check if everything is properly set using a small set of input file
 
     rjBitSeq testDataDir conditionA_1.prob conditionA_2.prob C conditionB_1.prob conditionB_2.prob
 
-The installation will be successful if the following output is displayed:
+The installation will be successful if the following output is displayed (denote by `wd` the full path of your working directory:
 
-    output written to /home/../working/testDataDir
+    output written to wd/testDataDir
     First condition files:
         	: conditionA_1.prob, 1
         	: conditionA_2.prob, 2
     Second condition files:
         	: conditionB_1.prob, 1
         	: conditionB_2.prob, 2
-    computing clusters (output written to /home/../workingDir/testDataDir/partitionMerge2.Rout)
+    computing clusters (output written to wd/testDataDir/partitionMerge2.Rout)
     
     real	0m8.159s
     user	0m10.412s
@@ -107,7 +107,7 @@ The installation will be successful if the following output is displayed:
     user	4m7.648s
     sys	    0m1.154s
     Done!
-    Estimates written to home/../workingDir/testDataDir/estimates.txt
+    Estimates written to wd/testDataDir/estimates.txt
 
 
 # Workflow and parallel runs
