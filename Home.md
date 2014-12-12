@@ -70,7 +70,7 @@ The installation will be successful if the following output is displayed:
     
     real	0m8.159s
     user	0m10.412s
-    sys    	0m1.154s
+    sys     0m1.154s
     done!
     Running Reversible Jump using parallel GNU
     (#M nTranscripts ClusterID nReads)
@@ -105,7 +105,7 @@ The installation will be successful if the following output is displayed:
     
     real	1m7.859s
     user	4m7.648s
-    sys	        0m1.154s
+    sys	    0m1.154s
     Done!
     Estimates written to home/../workingDir/testDataDir/estimates.txt
 
