@@ -1,5 +1,3 @@
-# Workflow and parallel runs
-
 The overall workflow is summarized at the following Figure.
 
 ![General work-flow of the algorithm](https://dl.dropboxusercontent.com/u/78840230/pipe.png)
