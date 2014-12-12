@@ -24,6 +24,18 @@ The user can check if the installation is successful, see [this](https://github.
 
 # Usage 
 
+rjBitSeq works with alignment probabilities of reads on a given set of transcripts, for two conditions. These probabilities is the input of the calling function. 
+
+### Pre-processing steps
+
+In order to compute the alignment probabilities (`.prob` files) it is required to 
+ 
+1. map each set of reads with `bowtie` 
+
+2. use the `parseAlignment` command of BitSeq. 
+
+### Main call
+
 Assuming that rjBitSeq is compiled from source and that its binaries are included in your `$PATH` variable, the following command wraps all necessary functions:
 
     rjBitSeq <outputDir> <.prob files condition A> C <prob files condition B>
@@ -35,12 +47,6 @@ Your `$PATH` variable should also includes `R`, `boost` libraries and `GNUparall
 + `outputDir`: output directory
 + `.prob files condition A`: Space-separated list of files that contain the alignment probabilities of each read per replicate of condition A.
 + `.prob files condition B`: Space-separated list of files that contain the alignment probabilities of each read per replicate of condition B.
-
-Pre-processing steps: In order to compute the alignment probabilities (`.prob` files) it is required to 
- 
-1. map each set of reads with `bowtie` 
-
-2. use the `parseAlignment` command of BitSeq. 
 
 ### Main output file
 + `estimates.txt`: estimates of relative transcript expression for each condition, the posterior probability of differential expression and the DE transcripts, when controlling the FDR at the 0.01, 0.05 and 0.10 levels.
