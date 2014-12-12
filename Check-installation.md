@@ -1,6 +1,6 @@
 # Check installation
 
-Make sure that your `$PATH` includes riBitSeq binaries, `R`, `boost` libraries and the `GNUparallel` shell tool. Then check if everything is properly set using a small set of input files, included in the source archive. Extract the `.prob` files from `test-data.tar` and run the command:
+Make sure that your `$PATH` includes all rjBitSeq binaries, `R`, `boost` libraries and the `GNUparallel` shell tool. Then check if everything is properly set using a small set of input files, included in the source archive. Extract the `.prob` files from `test-data.tar` and run the command:
 
     rjBitSeq testDataDir conditionA_1.prob conditionA_2.prob C conditionB_1.prob conditionB_2.prob
 
