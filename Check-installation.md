@@ -4,7 +4,7 @@ Make sure that your `$PATH` includes all rjBitSeq binaries, `R`, `boost` librari
 
     rjBitSeq testDataDir conditionA_1.prob conditionA_2.prob C conditionB_1.prob conditionB_2.prob
 
-If the installation is successful, the expected output will be similar to the following lines (denote by `wd` the full path of your working directory):
+If the installation is successful, the expected output printed on the screen will be similar to the following lines (denote by `wd` the full path of your working directory):
 
     output written to wd/testDataDir
     First condition files:
