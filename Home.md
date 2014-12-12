@@ -42,8 +42,6 @@ Pre-processing steps: In order to compute the alignment probabilities (`.prob` f
 
 2. use the `parseAlignment` command of BitSeq. 
 
-See the [Example](https://github.com/mqbssppe/rjBitSeq-1.0/wiki#example) section for details.
-
 ### Main output file
 + `estimates.txt`: estimates of relative transcript expression for each condition, the posterior probability of differential expression and the DE transcripts, when controlling the FDR at the 0.01, 0.05 and 0.10 levels.
 
