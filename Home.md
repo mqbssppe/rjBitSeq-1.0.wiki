@@ -53,6 +53,7 @@ See the [Example](https://github.com/mqbssppe/rjBitSeq-1.0/wiki#example) section
 + `tmp/nReadsPerCluster.txt`: total number of reads per cluster for each condition
 + `tmp/triplet_sparse_matrix.txt`: Non-zero elements of the sparse matrix. The first and second column correspond to the row and column indices, respectively.
 
+See [this link](https://github.com/mqbssppe/rjBitSeq-1.0/wiki/Check-installation#printed-output) for explanation regarding the output printed on the screen.
 
 # Workflow and parallel runs
 
