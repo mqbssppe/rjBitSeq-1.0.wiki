@@ -16,9 +16,9 @@ In order to successfully install the rjBitSeq pipeline, the following software i
 * [BitSeq](https://github.com/BitSeq/BitSeq)
 * `R` (version >= 3.0.2)
 * `R` libraries: [`Matrix`](http://cran.r-project.org/web/packages/Matrix/index.html), [`foreach`](http://cran.r-project.org/web/packages/foreach/index.html), [`doMC`](http://cran.r-project.org/web/packages/doMC/index.html)
-* [`parallel` GNU](http://www.gnu.org/software/parallel/) shell tool.
+* [GNUparallel](http://www.gnu.org/software/parallel/) shell tool.
 
-[Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) (or 1) is also required in order to map the RNA-seq reads into the reference transcriptome. To install rjBitSeq on your Linux system [download](https://github.com/mqbssppe/rjBitSeq-1.0/archive/master.zip) and extract the source code, then enter into the extracted directory and run `make`, assuming that the `g++` GNU compiler is available on your system. 
+[Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) (or 1) is also required in order to map the RNA-seq reads into the reference transcriptome. To install rjBitSeq on your Linux system [download](https://github.com/mqbssppe/rjBitSeq-1.0/archive/master.zip) and extract the source code, then enter into the extracted directory and run `make`. The `g++` GNU compiler should be also available on your system. 
 
 # Usage 
 
@@ -26,7 +26,7 @@ Assuming that rjBitSeq is compiled from source and that its binaries are include
 
     rjBitSeq <outputDir> <.prob files condition A> C <prob files condition B>
 
-Your `$PATH` variable should also includes `R`, `boost` libraries and `parallelGNU` shell tool.
+Your `$PATH` variable should also includes `R`, `boost` libraries and `GNUparallel` shell tool.
 
 ### Input notation: 
 
@@ -57,7 +57,58 @@ The user can check if everything is properly set using a small set of input file
 
     rjBitSeq testDataDir conditionA_1.prob conditionA_2.prob C conditionB_1.prob conditionB_2.prob
 
-The installation will be successful if no error messages are displayed on the screen and the testDataDir/estimates.txt contains the estimates for a small set of 90 transcripts (the run-time should be almost 1 minute).
+The installation will be successful if the following output is displayed:
+
+    output written to /home/../working/testDataDir
+    First condition files:
+        	: conditionA_1.prob, 1
+        	: conditionA_2.prob, 2
+    Second condition files:
+        	: conditionB_1.prob, 1
+        	: conditionB_2.prob, 2
+    computing clusters (output written to /home/../workingDir/testDataDir/partitionMerge2.Rout)
+    
+    real	0m8.159s
+    user	0m10.412s
+    sys	        0m1.799s
+    done!
+    Running Reversible Jump using parallel GNU
+    (#M nTranscripts ClusterID nReads)
+    # 87 4 20 1976
+    # 87 4 17 1975
+    # 87 4 25 1951
+    # 87 4 4 1950
+    # 87 4 28 1944
+    # 87 4 19 1942
+    # 87 4 5 1929
+    # 87 4 26 1931
+    # 87 4 10 1909
+    # 87 4 22 1891
+    # 87 4 7 1879
+    # 87 4 13 1874
+    # 87 4 2 1871
+    # 87 4 23 1871
+    # 87 4 14 1867
+    # 87 4 16 1866
+    # 87 4 9 513
+    # 90 1 18 491
+    # 90 1 21 488
+    # 90 1 27 475
+    # 87 4 8 1798
+    # 87 4 1 1861
+    # 87 4 11 1843
+    # 90 1 6 465
+    # 90 1 3 452
+    # 90 1 24 451
+    # 90 1 12 435
+    # 90 1 15 433
+    
+    real	1m7.859s
+    user	4m7.648s
+    sys	        0m1.154s
+    Done!
+    Estimates written to home/../workingDir/testDataDir/estimates.txt
+
 
 # Workflow and parallel runs
 
