@@ -30,9 +30,9 @@ rjBitSeq works with alignment probabilities (`.prob` files) of reads on a given 
 
 In order to compute the alignment probabilities (`.prob` files) it is required to 
  
-1. map each set of reads with `bowtie` 
+1. map each set of reads (`.fastq` files) with `bowtie` and obtain the corresponding `.sam` files.
 
-2. use the `parseAlignment` command of BitSeq. 
+2. For each `.sam` file use the `parseAlignment` command of BitSeq. 
 
 ### Main call
 
