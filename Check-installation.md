@@ -56,7 +56,7 @@ If the installation is successful, the expected output will be similar to the fo
     Done!
     Estimates written to wd/testDataDir/estimates.txt
 
-### Note
+### Output explanation
 
 The test files correspond to the (logarithmic) alignment probabilities of reads for two replicates of two conditions, given an artificial set of 90 transcripts. The alignment probabilities of the first condition correspond to `conditionA_1.prob` and `conditionA_2.prob` containing 10134 and 10194 (aligned) reads, respectively. Similarly, the alignment probabilities of the second condition correspond to `conditionB_1.prob` and `conditionB_2.prob` containing 9948 and 10055 (aligned) reads, respectively. 
 
