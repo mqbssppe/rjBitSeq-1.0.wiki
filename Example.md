@@ -1,6 +1,6 @@
 Assume that there are two replicates per sample consisting of paired-end reads: 
 
-| fastq file    | condition     | replicate     | read pair     |
+| fastq file    | condition     | replicate     | read mate     |
 | ------------- |:-------------:|:-------------:|:-------------:|
 | `A1_1.fastq`  | A             | 1             | left          |
 | `A1_2.fastq`  | A             | 1             | right         |
