@@ -54,9 +54,15 @@ If the installation is successful, the expected output printed on the screen wil
     Done!
     Estimates written to wd/testDataDir/estimates.txt
 
-### Printed output
+### Note
+
+If you are running GNUparallel for the very first time in this example, you may also see a citation info. This can be disabled by running `parallel --bibtex` and the `will cite`.
+
+### Description of test files
 
 The test files correspond to the (logarithmic) alignment probabilities of reads for two replicates of two conditions, given an artificial set of 90 transcripts. The alignment probabilities of the first condition correspond to `conditionA_1.prob` and `conditionA_2.prob` containing 10134 and 10194 (aligned) reads, respectively. Similarly, the alignment probabilities of the second condition correspond to `conditionB_1.prob` and `conditionB_2.prob` containing 9948 and 10055 (aligned) reads, respectively. 
+
+### Printed output
 
 Based on the available reads, the set of 90 transcripts is partitioned to 28 clusters. The rjMCMC algorithm runs in parallel for each cluster (the previous output corresponds to 4 cores). 
 
