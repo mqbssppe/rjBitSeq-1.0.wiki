@@ -1,4 +1,4 @@
-Assume that there are two replicates per sample consisting of paired-end reads: 
+Assume that there are two replicates per sample consisting of the following paired-end reads: 
 
 | fastq file    | condition     | replicate     | read mate     |
 | ------------- |:-------------:|:-------------:|:-------------:|
@@ -12,7 +12,7 @@ Assume that there are two replicates per sample consisting of paired-end reads:
 | `B2_2.fastq`  | B             | 2             | right         |
 
 
-As described in the table, there are two replicates per condition. Denote by `reference.fa` the fasta file with the transcriptome annotation. Let `outputDir` denotes the output directory of the rjMCMC algorithm. The following code describes a typical implementation of the whole pipeline, assuming that all input files are in the working directory (replace by the full paths otherwise).
+Denote by `reference.fa` the fasta file with the transcriptome annotation. Let `outputDir` denotes the output directory of the rjMCMC algorithm. The following code describes a typical implementation of the whole pipeline, assuming that all input files are in the working directory (replace by the full paths otherwise).
 
     # build bowtie2 indices and align reads
     # [bowtie2 should also be included in your $PATH]
