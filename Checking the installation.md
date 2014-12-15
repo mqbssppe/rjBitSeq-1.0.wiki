@@ -56,7 +56,7 @@ If the installation is successful, the expected output printed on the screen wil
 
 ### Note
 
-If you are running GNUparallel for the very first time in this example, you may also see a citation info. This can be disabled by running `parallel --bibtex` and the `will cite`.
+If you are running GNUparallel for the very first time in this example, you may also see a citation info. This can be disabled by running `parallel --bibtex` and then `will cite`.
 
 ### Description of test files
 
