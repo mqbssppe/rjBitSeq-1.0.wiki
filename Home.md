@@ -2,7 +2,7 @@
 
 rjBitSeq [1] implements a Bayesian model selection approach in order to simultaneously estimate transcript expression and perform Differential Expression (DE) analysis from RNA-seq data, given two (replicated) samples of biological conditions. A hierarchical Bayesian model builds upon the BitSeq [2, 3] framework and the posterior distribution of transcript expression and differential expression is inferred using Markov Chain Monte Carlo (MCMC). A Gibbs sampler performs fixed dimension updates, while a reversible jump mechanism proposes transdimensional transitions. A cluster representation of the aligned reads to the transcriptome allows the parallel estimation of the marginal posterior distribution of subsets of transcripts.
 
-1. Papastamoulis P. and Rattray M. (2014). _A Bayesian model selection approach for identifying differentially expressed transcripts from RNA-Seq data._ (submitted). arXiv:1412.3050 [stat.ME] 
+1. Papastamoulis P. and Rattray M. (2014). [_A Bayesian model selection approach for identifying differentially expressed transcripts from RNA-Seq data._](http://arxiv.org/abs/1412.3050) (submitted). arXiv:1412.3050 [stat.ME] 
 
 2. Glaus P, Honkela A. and Rattray M. (2012). _Identifying differentially expressed transcripts from RNA-Seq data with biological variation._ Bioinformatics (28): 1721-1728.
 
