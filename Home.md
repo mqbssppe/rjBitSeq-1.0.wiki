@@ -61,8 +61,8 @@ A description of the output printed on the screen is given [here](https://github
 
 ### Extra features
 
-A collapsed version of our model is also available. The main call for the collapsed sampler is the following:
+An improved collapsed version of our model is also available. The main call for the collapsed sampler is the following:
 
     collapsed-rjBitSeq <outputDir> <.prob files condition A> C <prob files condition B>
 
-The output is similar to the one arising from the rjBitSeq commangd. Note that the default rjMCMC sampler has been shown to provide better control of the False Discovery Rate.
+The output is similar to the one arising from the rjBitSeq commangd.
